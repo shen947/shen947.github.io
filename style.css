@@ -115,7 +115,7 @@ a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 .sheet__title { font: 600 var(--text-lg)/1.2 var(--font-display); color: var(--color-ink); }
 .sheet__meta { font-size: var(--text-sm); color: var(--color-muted); }
 .ledger td.said { font-style: italic; color: var(--color-ink); }
-.ledger--said td.said { width: 46%; }
+.ledger--said td.said { width: 40%; }
 .hero__sheet .ledger td { padding-block: var(--space-md); font-size: var(--text-lg); }
 .hero__sheet .ledger td.num { font-size: var(--text-lg); }
 .hero__sheet { padding: var(--space-xl) var(--space-xl) var(--space-lg); }
