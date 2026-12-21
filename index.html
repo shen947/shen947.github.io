@@ -39,8 +39,8 @@
     <h1 id="hero-title">Spoken words in.<br>Clean rows out.</h1>
     <p class="lead hero__lead">Data engineer in Mumbai, building open-source voice and data tools for India.</p>
     <div class="actions">
+      <a class="btn btn--primary" href="mailto:shubham.singh.dataeng@gmail.com">Write to me</a>
       <a class="btn btn--quiet" href="#work">See the work</a>
-      <a class="btn btn--quiet" href="https://github.com/shen947">GitHub</a>
     </div>
 
     <figure class="sheet hero__sheet" aria-labelledby="sheet-cap">
@@ -48,12 +48,15 @@
         <span class="sheet__title">Bolo Khata</span>
         <span class="sheet__meta">one sentence at the counter</span>
       </div>
-      <p class="said" lang="hi-Latn">“Ramesh ne 250 ka saman liya, kal dega.”</p>
-      <table class="ledger">
-        <thead><tr><th scope="col">Customer</th><th scope="col">Entry</th><th scope="col">Pays</th><th scope="col" class="num">Amount</th></tr></thead>
-        <tbody><tr class="is-current"><td>Ramesh</td><td>Credit</td><td>Tomorrow</td><td class="num">₹250</td></tr></tbody>
+      <table class="ledger ledger--said">
+        <thead><tr><th scope="col">Said</th><th scope="col">Customer</th><th scope="col">Entry</th><th scope="col" class="num">Amount</th></tr></thead>
+        <tbody>
+          <tr class="is-current"><td class="said" lang="hi-Latn">“Ramesh ne 250 ka saman liya, kal dega”</td><td>Ramesh</td><td>Credit, pays tomorrow</td><td class="num">₹250</td></tr>
+          <tr><td class="said" lang="hi-Latn">“Sunita ne 500 jama kiye”</td><td>Sunita</td><td>Payment</td><td class="num">₹500</td></tr>
+          <tr><td class="said" lang="hi-Latn">“Mohan ne dhai sau ka atta liya”</td><td>Mohan</td><td>Credit</td><td class="num">₹250</td></tr>
+        </tbody>
       </table>
-      <figcaption id="sheet-cap" class="caption">A sample entry. Bolo Khata reads it back before it saves.</figcaption>
+      <figcaption id="sheet-cap" class="caption">Sample entries, read back before saving.</figcaption>
     </figure>
   </div>
 </section>
@@ -61,7 +64,7 @@
 <section class="work" id="work" aria-labelledby="work-title">
   <div class="container">
     <div class="head">
-      <h2 id="work-title">Built in public</h2>
+      <h2 id="work-title">Six things I built</h2>
     </div>
     <table class="index">
       <thead><tr><th scope="col">Project</th><th scope="col">What it does</th><th scope="col"><span class="visually-hidden">Links</span></th></tr></thead>
@@ -92,8 +95,8 @@
       </div>
     </div>
     <div class="stack__shots">
-      <figure class="shot"><div class="shot__frame" data-slot="freedive-bar" data-kind="product"><img src="img/freedive-bar.webp" width="1000" height="653" alt="The Freedive bar listening, then reporting it opened Notepad, then an amber card asking for a typed yes before shutting down" loading="lazy"></div><figcaption class="caption">The bar, captured on Windows by CI.</figcaption></figure>
-      <figure class="shot"><div class="shot__frame" data-slot="freedive-compare" data-kind="product"><img src="img/freedive-compare.webp" width="1600" height="1040" alt="Table comparing Freedive with two other voice agents on keys, privacy, Windows, Hinglish and price" loading="lazy"></div><figcaption class="caption">How it compares, as of December 2026.</figcaption></figure>
+      <figure class="shot"><div class="shot__frame" data-slot="freedive-bar" data-kind="product"><img src="img/freedive-bar.webp" srcset="img/freedive-bar-800.webp 800w, img/freedive-bar.webp 1000w" sizes="(min-width: 60rem) 52vw, 100vw" width="1000" height="653" alt="The Freedive bar listening, then reporting it opened Notepad, then an amber card asking for a typed yes before shutting down" loading="lazy"></div><figcaption class="caption">The bar, captured on Windows by CI.</figcaption></figure>
+      <figure class="shot"><div class="shot__frame" data-slot="freedive-compare" data-kind="product"><img src="img/freedive-compare.webp" srcset="img/freedive-compare-800.webp 800w, img/freedive-compare.webp 1600w" sizes="(min-width: 60rem) 52vw, 100vw" width="1600" height="1040" alt="Table comparing Freedive with two other voice agents on keys, privacy, Windows, Hinglish and price" loading="lazy"></div><figcaption class="caption">How it compares, as of December 2026.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -107,14 +110,13 @@
         <div><dt>backend tests</dt><dd class="num">358</dd></div>
         <div><dt>fuzzed sentences, no crash</dt><dd class="num">4,000</dd></div>
       </dl>
-      <p class="note">Finalist, Scaler × Wispr Flow, India Runs on Voice, 2026.</p>
       <div class="actions">
         <a class="btn btn--quiet" href="https://bolo-khata-lucv.onrender.com/">Live demo</a>
         <a class="btn btn--quiet" href="https://github.com/shen947/bolo-khata">Code</a>
       </div>
     </div>
     <div class="stack__shots">
-      <figure class="shot"><div class="shot__frame" data-slot="bolo-laptop" data-kind="product"><img src="img/bolo-laptop.webp" width="1366" height="860" alt="Bolo Khata home screen in Hindi: total owed, a large microphone button and the customers to collect from today, each with a WhatsApp button" loading="lazy"></div><figcaption class="caption">Home, in Hindi: who owes what.</figcaption></figure>
+      <figure class="shot"><div class="shot__frame" data-slot="bolo-laptop" data-kind="product"><img src="img/bolo-laptop.webp" srcset="img/bolo-laptop-800.webp 800w, img/bolo-laptop.webp 1366w" sizes="(min-width: 60rem) 52vw, 100vw" width="1366" height="860" alt="Bolo Khata home screen in Hindi: total owed, a large microphone button and the customers to collect from today, each with a WhatsApp button" loading="lazy"></div><figcaption class="caption">Home, in Hindi: who owes what.</figcaption></figure>
       <figure class="shot shot--phones">
         <div class="phones">
           <div class="shot__frame shot__frame--phone" data-slot="bolo-home" data-kind="product"><img src="img/bolo-home.webp" width="390" height="844" alt="Bolo Khata on a phone, the speak button" loading="lazy"></div>
@@ -139,13 +141,13 @@
       </div>
     </div>
     <div class="stack__shots">
-      <figure class="shot"><div class="shot__frame" data-slot="dash2pipe-sample" data-kind="product"><img src="img/dash2pipe-sample.webp" width="1600" height="1000" alt="dash2pipe sample report: the dashboard image beside each metric's check, two matches and one mismatch" loading="lazy"></div><figcaption class="caption">A planted wrong query, caught.</figcaption></figure>
-      <figure class="shot"><div class="shot__frame" data-slot="dash2pipe-home" data-kind="product"><img src="img/dash2pipe-home.webp" width="1600" height="1000" alt="The dash2pipe website home page" loading="lazy"></div><figcaption class="caption">Three samples run with no API key.</figcaption></figure>
+      <figure class="shot"><div class="shot__frame" data-slot="dash2pipe-sample" data-kind="product"><img src="img/dash2pipe-sample.webp" srcset="img/dash2pipe-sample-800.webp 800w, img/dash2pipe-sample.webp 1600w" sizes="(min-width: 60rem) 52vw, 100vw" width="1600" height="1000" alt="dash2pipe sample report: the dashboard image beside each metric's check, two matches and one mismatch" loading="lazy"></div><figcaption class="caption">A planted wrong query, caught.</figcaption></figure>
+      <figure class="shot"><div class="shot__frame" data-slot="dash2pipe-home" data-kind="product"><img src="img/dash2pipe-home.webp" srcset="img/dash2pipe-home-800.webp 800w, img/dash2pipe-home.webp 1600w" sizes="(min-width: 60rem) 52vw, 100vw" width="1600" height="1000" alt="The dash2pipe website home page" loading="lazy"></div><figcaption class="caption">Three samples run with no API key.</figcaption></figure>
     </div>
   </div>
 </section>
 
-<section class="stack stack--well" id="rahisaathi" aria-labelledby="rs-title">
+<section class="stack" id="rahisaathi" aria-labelledby="rs-title">
   <div class="container stack__grid">
     <div class="stack__pane">
       <h2 id="rs-title">RahiSaathi</h2>
@@ -159,8 +161,7 @@
       </div>
     </div>
     <div class="stack__shots">
-      <figure class="shot"><div class="shot__frame" data-slot="rahisaathi-readback" data-kind="product"><img src="img/rahisaathi-readback.webp" width="1600" height="1000" alt="RahiSaathi demo: the rider's phone asks haan or nahi after the customer replied with a new delivery slot" loading="lazy"></div><figcaption class="caption">Customer not home: rebooked, then read back.</figcaption></figure>
-      <figure class="shot shot--detail"><div class="shot__frame shot__frame--tall" data-slot="rahisaathi-phone" data-kind="product"><img src="img/rahisaathi-phone.webp" width="656" height="1064" alt="The rider app: the customer replied with a 6 to 7 pm slot, and the agent asks the rider to confirm the reschedule with haan or nahi" loading="lazy"></div><figcaption class="caption">A team project, on synthetic data.</figcaption></figure>
+      <figure class="shot"><div class="shot__frame" data-slot="rahisaathi-readback" data-kind="product"><img src="img/rahisaathi-readback.webp" srcset="img/rahisaathi-readback-800.webp 800w, img/rahisaathi-readback.webp 1600w" sizes="(min-width: 60rem) 52vw, 100vw" width="1600" height="1000" alt="RahiSaathi demo: the rider's phone asks haan or nahi after the customer replied with a new delivery slot" loading="lazy"></div><figcaption class="caption">Customer not home: rebooked, then read back. A team project, on synthetic data.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -168,13 +169,13 @@
 <section class="practice" id="practice" aria-labelledby="practice-title">
   <div class="container practice__grid">
     <div class="practice__head">
-      <h2 id="practice-title">At work</h2>
-      <p class="lead">General Mills, Mumbai, since 2023. Work code stays private.</p>
+      <h2 id="practice-title">At General Mills since 2023</h2>
+      <p class="lead">Data Engineer I in Mumbai. The code stays private.</p>
     </div>
     <ul class="rows">
-      <li><h3>Pipelines and models</h3><p>Airflow and BigQuery pipelines, tested dbt models, star schemas.</p></li>
-      <li><h3>Language models on real data</h3><p>Generated metadata a person reviews; plain questions over tables.</p></li>
-      <li><h3>Governance</h3><p>Lineage and reconciliation, so a number can be traced.</p></li>
+      <li><h3>Pipelines and models</h3><p>Legacy ETL moved to Airflow and BigQuery.</p><dl class="facts facts--row"><div><dt>pipelines modernised</dt><dd class="num">50+</dd></div><div><dt>dbt models</dt><dd class="num">160+</dd></div></dl></li>
+      <li><h3>Language models on real data</h3><p>Table descriptions a data steward reviews.</p><dl class="facts facts--row"><div><dt>datasets described</dt><dd class="num">400+</dd></div><div><dt>tables modelled as star schemas</dt><dd class="num">315+</dd></div></dl></li>
+      <li><h3>Governance and cost</h3><p>Lineage and reconciliation.</p><dl class="facts facts--row"><div><dt>cut from the GCP bill</dt><dd class="num">15%</dd></div></dl></li>
     </ul>
   </div>
 </section>
@@ -201,8 +202,8 @@
           <tr class="ledger__group"><th scope="rowgroup" colspan="3">Recognition</th></tr>
           <tr><td class="num">2026</td><td>Finalist, India Runs on Voice</td><td>Scaler × Wispr Flow, Bengaluru</td></tr>
           <tr><td class="num">2022</td><td>90th worldwide, Meta Global Hackathon</td><td>Online</td></tr>
-          <tr><td class="num"><span class="fill" data-fill="year">year</span></td><td>Winner, Codeicon 4.0</td><td>General Mills</td></tr>
-          <tr><td class="num"><span class="fill" data-fill="year">year</span></td><td>Finalist, KakushIn 6.0</td><td>Nomura</td></tr>
+          <tr><td class="num"></td><td>Winner, Codeicon 4.0</td><td>General Mills</td></tr>
+          <tr><td class="num"></td><td>Finalist, KakushIn 6.0</td><td>Nomura</td></tr>
         </tbody>
       </table>
     </div>
@@ -213,7 +214,7 @@
 
 <footer class="close" aria-labelledby="close-title">
   <div class="container close__inner">
-    <h2 id="close-title" class="close__line">Something to build, or a question? Write to me.</h2>
+    <h2 id="close-title" class="close__line">A pipeline to fix, or a voice tool to build? Write to me.</h2>
     <p class="close__mail"><a href="mailto:shubham.singh.dataeng@gmail.com">shubham.singh.dataeng@gmail.com</a></p>
     <ul class="close__links">
       <li><a href="https://www.linkedin.com/in/shubham-singh7882/">LinkedIn</a></li>
