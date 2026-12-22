@@ -4,14 +4,14 @@ Shubham Singh's personal site, served by GitHub Pages from `main` at https://she
 
 ## Standing rule
 
-Whenever a project of Shubham's is created or changes in a way a visitor would notice (new project, new live demo, new headline feature, a result such as a hackathon placing), update this site and his GitHub profile in the same piece of work:
+Whenever work on one of Shubham's projects finishes (new or existing), ask him: "Should I update your website and GitHub profile for this?" Say in one line what would change. If he says yes, or already asked for it in that conversation, do all of these in the same piece of work:
 
 1. **This site** (`index.html`): see "Adding or updating a project" below.
 2. **Profile README** (`shen947/shen947`, file `README.md`): the "Featured projects" table, the "Recognition" line and the stack line.
 3. **The project's repo**: About description (one sentence, under 350 characters), website link, and topics. These are repo settings: the GitHub API path is blocked from Claude's cloud sandbox, so set them in the browser (the gear next to "About").
 4. **Pins** on github.com/shen947 if the project should be among the top four to six.
 
-Show Shubham a short list of what will change before pushing or saving public changes, unless he already asked for the update in that conversation.
+If he says no, leave the public pages alone and do not ask again for the same change.
 
 ## Never put on the site or profile
 
