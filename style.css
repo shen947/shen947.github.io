@@ -46,22 +46,12 @@ a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.18e
 .hero__text { position: relative; z-index: 2; padding: 5.5rem var(--side) 2.5rem; pointer-events: none; }
 .hero__text > * { max-width: min(50vw, 46rem); }
 .hero__text > h1 { max-width: min(60vw, 62rem); }
-.hero__text a, .hero__text input, .hero__text button, .hero__text label { pointer-events: auto; }
-.hero h1 { font-size: clamp(2.25rem, min(4.15vw, 9.4vh), 4.6rem); line-height: 0.94; text-wrap: initial; }
-.hero h1 span { display: block; text-wrap: balance; }
+.hero__text a { pointer-events: auto; }
+.hero h1 { font-size: clamp(2.5rem, min(6.1vw, 13vh), 7.25rem); line-height: 0.92; text-wrap: initial; }
+.hero h1 span { display: block; max-width: 6.7em; text-wrap: balance; }
 .hero__text > p { margin: 1.25rem 0 1.6rem; max-width: 34ch; font-size: clamp(1.15rem, 1.5vw, 1.45rem); line-height: 1.35; }
 .hero .btn { background: var(--red); }
 .hero .btn--solid { background: var(--white); border-color: var(--white); color: var(--red); }
-.try { display: none; margin-top: clamp(1.5rem, 4.5vh, 3rem); }
-.live .try { display: block; }
-.try label { display: block; margin-bottom: 0.5rem; font-weight: 700; }
-.try__row { display: flex; max-width: 29rem; background: var(--white); border-radius: 0.4rem; }
-.try input { flex: 1; min-width: 0; height: 3.4rem; padding: 0.2rem 1rem 0; border: 0; border-radius: 0.4rem; background: transparent; color: var(--ink); font: 500 1.125rem/1 var(--font); }
-.try input::placeholder { color: #6b6880; opacity: 1; }
-.try input:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
-.try button { flex: none; margin: 0.35rem; padding: 0.15rem 1.2rem 0; border: 0; border-radius: 0.25rem; background: var(--gold); color: var(--ink); font: 800 1.0625rem/1 var(--font); font-stretch: 110%; cursor: pointer; }
-.try button:focus-visible { outline: 3px solid var(--ink); outline-offset: -5px; }
-.try__note { margin-top: 0.6rem; font-size: 1rem; }
 
 /* what I do: the letters take a new shape for each role */
 .do { padding: clamp(4rem, 12vh, 8rem) var(--side) 0; background: var(--page); }
