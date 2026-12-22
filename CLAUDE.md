@@ -38,8 +38,8 @@ Show Shubham a short list of what will change before pushing or saving public ch
 
 ## Design rules (Almanac theme)
 
-- Colours and fonts only through the tokens at the top of `style.css`. Magenta (`--color-accent`) stays under about 5% of any screen: the one filled button, link underlines, the current row.
-- Square corners, two rule weights, no shadows, no gradients, no emoji icons. Figures in IBM Plex Mono, right-aligned.
+- Colours and fonts only through the tokens at the top of `style.css`. Magenta (`--color-accent`) stays under about 5% of any screen: the one filled button (in the hero), link underlines, the current row.
+- Square corners, two rule weights, no shadows, no gradients, no emoji icons. Figures in IBM Plex Mono: right-aligned in tables, starting at the text edge in `dl.facts`.
 - Labels and captions in sentence case, never uppercase or letter-spaced. No middle-dot strings, no arrows glued to links.
 - Copy: plain and specific. No em dashes, no hype words (seamless, robust, effortless, next-generation…).
 - Keep total visible words near 450 and about 80 per screen; add pictures or figures rather than paragraphs.

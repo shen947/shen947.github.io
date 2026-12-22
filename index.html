@@ -7,14 +7,14 @@
 <meta name="description" content="Shubham Singh builds data platforms at work and open-source voice and data tools for India: Freedive, Bolo Khata, dash2pipe and RahiSaathi.">
 <meta property="og:title" content="Shubham Singh, data engineer in Mumbai">
 <meta property="og:description" content="Open-source voice and data tools for India, and the data platforms behind them.">
-<meta property="og:image" content="https://shen947.github.io/img/og.png">
+<meta property="og:image" content="https://shen947.github.io/img/og.png?v=2">
 <meta property="og:url" content="https://shen947.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://shen947.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/hanken-grotesk-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261221b">
+<link rel="stylesheet" href="style.css?v=20261222">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Shubham Singh","jobTitle":"Data Engineer","address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressCountry":"IN"},"email":"mailto:shubham.singh.dataeng@gmail.com","url":"https://shen947.github.io/","sameAs":["https://github.com/shen947","https://www.linkedin.com/in/shubham-singh7882/"]}</script>
 </head>
 <body>
@@ -24,11 +24,11 @@
   <nav class="nav__pill" aria-label="Main">
     <a class="nav__mark" href="#top">Shubham Singh</a>
     <ul class="nav__links">
-      <li><a href="#work">Work</a></li>
-      <li><a href="#practice">At work</a></li>
+      <li><a href="#work">Projects</a></li>
+      <li><a href="#practice">Day job</a></li>
       <li><a href="#record">Record</a></li>
     </ul>
-    <a class="btn btn--primary btn--small" href="mailto:shubham.singh.dataeng@gmail.com">Write to me</a>
+    <a class="btn btn--quiet btn--small" href="mailto:shubham.singh.dataeng@gmail.com">Write to me</a>
   </nav>
 </header>
 
@@ -36,24 +36,33 @@
 
 <section class="hero" id="top" aria-labelledby="hero-title">
   <div class="container hero__inner">
-    <h1 id="hero-title">Spoken words in.<br>Clean rows out.</h1>
-    <p class="lead hero__lead">Data engineer in Mumbai, building open-source voice and data tools for India.</p>
-    <div class="actions">
-      <a class="btn btn--primary" href="mailto:shubham.singh.dataeng@gmail.com">Write to me</a>
-      <a class="btn btn--quiet" href="#work">See the work</a>
+    <div class="hero__text">
+      <h1 id="hero-title">Spoken words in.<br>Clean rows out.</h1>
+      <p class="lead hero__lead">Data engineer in Mumbai, building open-source voice and data tools for India.</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="#work">See the projects</a>
+        <a class="btn btn--quiet" href="https://www.linkedin.com/in/shubham-singh7882/">LinkedIn</a>
+      </div>
     </div>
 
     <figure class="sheet hero__sheet" aria-labelledby="sheet-cap">
       <div class="sheet__head">
         <span class="sheet__title">Bolo Khata</span>
-        <span class="sheet__meta">one sentence at the counter</span>
+        <span class="sheet__meta">said, then saved</span>
       </div>
       <table class="ledger ledger--said">
-        <thead><tr><th scope="col">Said</th><th scope="col">Customer</th><th scope="col">Entry</th><th scope="col" class="num">Amount</th></tr></thead>
+        <thead><tr><th scope="col">Customer</th><th scope="col">Entry</th><th scope="col" class="num">Amount</th></tr></thead>
+        <tbody class="is-current">
+          <tr><td class="said" colspan="3" lang="hi-Latn">“Ramesh ne 250 ka saman liya, kal dega”</td></tr>
+          <tr><td>Ramesh</td><td>Credit, pays tomorrow</td><td class="num">₹250</td></tr>
+        </tbody>
         <tbody>
-          <tr class="is-current"><td class="said" lang="hi-Latn">“Ramesh ne 250 ka saman liya, kal dega”</td><td>Ramesh</td><td>Credit, pays tomorrow</td><td class="num">₹250</td></tr>
-          <tr><td class="said" lang="hi-Latn">“Sunita ne 500 jama kiye”</td><td>Sunita</td><td>Payment</td><td class="num">₹500</td></tr>
-          <tr><td class="said" lang="hi-Latn">“Mohan ne dhai sau ka atta liya”</td><td>Mohan</td><td>Credit</td><td class="num">₹250</td></tr>
+          <tr><td class="said" colspan="3" lang="hi-Latn">“Sunita ne 500 jama kiye”</td></tr>
+          <tr><td>Sunita</td><td>Payment</td><td class="num">₹500</td></tr>
+        </tbody>
+        <tbody>
+          <tr><td class="said" colspan="3" lang="hi-Latn">“Mohan ne dhai sau ka atta liya”</td></tr>
+          <tr><td>Mohan</td><td>Credit</td><td class="num">₹250</td></tr>
         </tbody>
       </table>
       <figcaption id="sheet-cap" class="caption">Sample entries, read back before saving.</figcaption>
@@ -112,6 +121,7 @@
       </dl>
       <div class="actions">
         <a class="btn btn--quiet" href="https://bolo-khata-lucv.onrender.com/">Live demo</a>
+        <a class="btn btn--quiet" href="https://drive.google.com/file/d/1WZqULQn2dxvKkSxSnJ2WQqoT_6iksasq/view">1-minute video</a>
         <a class="btn btn--quiet" href="https://github.com/shen947/bolo-khata">Code</a>
       </div>
     </div>
@@ -141,8 +151,7 @@
       </div>
     </div>
     <div class="stack__shots">
-      <figure class="shot"><div class="shot__frame" data-slot="dash2pipe-sample" data-kind="product"><img src="img/dash2pipe-sample.webp" srcset="img/dash2pipe-sample-800.webp 800w, img/dash2pipe-sample.webp 1600w" sizes="(min-width: 60rem) 52vw, 100vw" width="1600" height="1000" alt="dash2pipe sample report: the dashboard image beside each metric's check, two matches and one mismatch" loading="lazy"></div><figcaption class="caption">A planted wrong query, caught.</figcaption></figure>
-      <figure class="shot"><div class="shot__frame" data-slot="dash2pipe-home" data-kind="product"><img src="img/dash2pipe-home.webp" srcset="img/dash2pipe-home-800.webp 800w, img/dash2pipe-home.webp 1600w" sizes="(min-width: 60rem) 52vw, 100vw" width="1600" height="1000" alt="The dash2pipe website home page" loading="lazy"></div><figcaption class="caption">Three samples run with no API key.</figcaption></figure>
+      <figure class="shot"><div class="shot__frame" data-slot="dash2pipe-sample" data-kind="product"><img src="img/dash2pipe-sample.webp" srcset="img/dash2pipe-sample-800.webp 800w, img/dash2pipe-sample.webp 1600w" sizes="(min-width: 60rem) 52vw, 100vw" width="1600" height="1000" alt="dash2pipe sample report: the dashboard image beside each metric's check, two matches and one mismatch" loading="lazy"></div><figcaption class="caption">A planted wrong query, caught. Three samples run with no API key.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -153,10 +162,11 @@
       <h2 id="rs-title">RahiSaathi</h2>
       <p class="lead">A rider says what went wrong, helmet on. The agent acts on a spoken “haan”.</p>
       <dl class="facts">
-        <div><dt>metres from the door, at most</dt><dd class="num">250</dd></div>
-        <div><dt>rupees: above this, a person decides</dt><dd class="num">500</dd></div>
+        <div><dt>metres away: “not home” is refused</dt><dd class="num">250</dd></div>
+        <div><dt>rupees: a bigger refund needs a supervisor</dt><dd class="num">500</dd></div>
       </dl>
       <div class="actions">
+        <a class="btn btn--quiet" href="https://drive.google.com/drive/folders/1qBJdC6T3DNEQQiWs8yOO_ABfl_wDyxYv">Video and slides</a>
         <a class="btn btn--quiet" href="https://github.com/shen947/rahisaathi">Code</a>
       </div>
     </div>
