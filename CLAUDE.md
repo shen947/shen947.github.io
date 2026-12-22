@@ -29,7 +29,7 @@ Show Shubham a short list of what will change before pushing or saving public ch
 - `index.html`: hero, `#do` (three roles), `#work` (four cards and the "More" list), `#record` (awards, study), `.end` (contact).
 - `style.css`: all styles, tokens at the top. After any CSS or JS change, bump the `?v=` queries in `index.html` and `404.html`.
 - `mess.js`, WebGL, no libraries:
-  - Hero: letters sort from messy lines into a portrait. `GRID` is a 108 x 108 brightness map of his photo, `LINES` the messy phrases. Visitors can type their own words. The text is never sent, stored or put in the address, and must stay that way.
+  - Hero: letters sort from messy lines into a portrait. `GRID` is a 108 x 108 brightness map of his photo, `LINES` the messy phrases. There was once a box for visitors' own words; Shubham asked for it to go, so do not bring it back.
   - `#do`: the letters take one shape per role as the page scrolls. Shapes are drawn in `SHAPES`.
   - Still pictures (`img/portrait.webp`, `img/shape-1..3.webp`) show when motion is reduced, scripts are off, or there is no graphics chip.
   - `?force` runs it anyway, `?sorted` jumps to the finished portrait, `?sorted&shape=1` holds a role shape.
