@@ -3,241 +3,176 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shubham Singh, data engineer in Mumbai</title>
-<meta name="description" content="Shubham Singh builds data platforms at work and open-source voice and data tools for India: Freedive, Bolo Khata, dash2pipe and RahiSaathi.">
-<meta property="og:title" content="Shubham Singh, data engineer in Mumbai">
-<meta property="og:description" content="Open-source voice and data tools for India, and the data platforms behind them.">
-<meta property="og:image" content="https://shen947.github.io/img/og.png?v=2">
+<title>Shubham Singh. Give me the mess, I'll build the system.</title>
+<meta name="description" content="Shubham Singh is a data engineer in Mumbai who turns messy speech, screenshots and old SQL into systems people use.">
+<meta name="theme-color" content="#b5121b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Give me the mess. I'll build the system.">
+<meta property="og:description" content="Shubham Singh, data engineer in Mumbai. Pipelines and AI tools at work, open-source voice and data tools after hours.">
+<meta property="og:image" content="https://shen947.github.io/img/og.png?v=3">
 <meta property="og:url" content="https://shen947.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://shen947.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/hanken-grotesk-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261222b">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Shubham Singh","jobTitle":"Data Engineer","address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressCountry":"IN"},"email":"mailto:shubham.singh.dataeng@gmail.com","url":"https://shen947.github.io/","sameAs":["https://github.com/shen947","https://www.linkedin.com/in/shubham-singh7882/"]}</script>
+<link rel="preload" href="fonts/anek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261223">
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('live');setTimeout(function(){if(!window.messReady)document.documentElement.classList.remove('live')},3000)}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Shubham Singh","jobTitle":"Data Engineer","worksFor":{"@type":"Organization","name":"General Mills"},"address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressCountry":"IN"},"email":"mailto:shubham.singh.dataeng@gmail.com","url":"https://shen947.github.io/","sameAs":["https://github.com/shen947","https://www.linkedin.com/in/shubham-singh7882/"]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="nav">
-  <nav class="nav__pill" aria-label="Main">
-    <a class="nav__mark" href="#top">Shubham Singh</a>
-    <ul class="nav__links">
-      <li><a href="#work">Projects</a></li>
-      <li><a href="#practice">Day job</a></li>
-      <li><a href="#record">Record</a></li>
-    </ul>
-    <a class="btn btn--quiet btn--small" href="mailto:shubham.singh.dataeng@gmail.com">Write to me</a>
+<header class="top">
+  <a class="top__name" href="#main">Shubham Singh</a>
+  <nav aria-label="Main">
+    <a href="#work">Projects</a>
+    <a href="#story">About</a>
+    <a href="#contact">Contact</a>
   </nav>
 </header>
 
 <main id="main">
 
-<section class="hero" id="top" aria-labelledby="hero-title">
-  <div class="container hero__inner">
-    <div class="hero__text">
-      <h1 id="hero-title">Spoken words in.<br>Clean rows out.</h1>
-      <p class="lead hero__lead">Data engineer in Mumbai, building open-source voice and data tools for India.</p>
-      <div class="actions">
-        <a class="btn btn--primary" href="#work">See the projects</a>
-        <a class="btn btn--quiet" href="https://www.linkedin.com/in/shubham-singh7882/">LinkedIn</a>
-      </div>
+<section class="hero" aria-labelledby="hero-title">
+  <img class="hero__still" src="img/portrait.webp" width="1080" height="1080" alt="Portrait of Shubham Singh, built out of lines of speech and SQL from his projects" fetchpriority="high">
+  <canvas class="hero__canvas" id="mess" aria-hidden="true"></canvas>
+  <div class="hero__text">
+    <h1 id="hero-title">Give me the mess. I’ll build the system.</h1>
+    <p>I’m Shubham, a data engineer in Mumbai. I turn messy speech, screenshots and old SQL into tools people use.</p>
+    <div class="row">
+      <a class="btn btn--solid" href="#work">See what I’ve built</a>
+      <button class="btn hero__toggle" id="toggle" type="button">Mess it up</button>
     </div>
-
-    <figure class="sheet hero__sheet" aria-labelledby="sheet-cap">
-      <div class="sheet__head">
-        <span class="sheet__title">Bolo Khata</span>
-        <span class="sheet__meta">said, then saved</span>
-      </div>
-      <table class="ledger ledger--said">
-        <thead><tr><th scope="col">Customer</th><th scope="col">Entry</th><th scope="col" class="num">Amount</th></tr></thead>
-        <tbody class="is-current">
-          <tr><td class="said" colspan="3" lang="hi-Latn">“Ramesh ne 250 ka saman liya, kal dega”</td></tr>
-          <tr><td>Ramesh</td><td>Credit, pays tomorrow</td><td class="num">₹250</td></tr>
-        </tbody>
-        <tbody>
-          <tr><td class="said" colspan="3" lang="hi-Latn">“Sunita ne 500 jama kiye”</td></tr>
-          <tr><td>Sunita</td><td>Payment</td><td class="num">₹500</td></tr>
-        </tbody>
-        <tbody>
-          <tr><td class="said" colspan="3" lang="hi-Latn">“Mohan ne dhai sau ka atta liya”</td></tr>
-          <tr><td>Mohan</td><td>Credit</td><td class="num">₹250</td></tr>
-        </tbody>
-      </table>
-      <figcaption id="sheet-cap" class="caption">Sample entries, read back before saving.</figcaption>
-    </figure>
   </div>
 </section>
 
 <section class="work" id="work" aria-labelledby="work-title">
-  <div class="container">
-    <div class="head">
-      <h2 id="work-title">Six things I built</h2>
-    </div>
-    <table class="index">
-      <thead><tr><th scope="col">Project</th><th scope="col">What it does</th><th scope="col"><span class="visually-hidden">Links</span></th></tr></thead>
-      <tbody>
-        <tr class="index__lead"><th scope="row"><a href="#freedive">Freedive</a></th><td>Offline voice control for Windows</td><td class="index__links"><a href="https://shen947.github.io/Freedive/">Try it</a></td></tr>
-        <tr><th scope="row"><a href="#bolo-khata">Bolo Khata</a></th><td>A spoken credit ledger for shops</td><td class="index__links"><a href="https://bolo-khata-lucv.onrender.com/">Try it</a></td></tr>
-        <tr><th scope="row"><a href="#dash2pipe">dash2pipe</a></th><td>Dashboard screenshot to SQL and a pipeline</td><td class="index__links"><a href="https://shen947.github.io/dash2pipe/">Try it</a></td></tr>
-        <tr><th scope="row"><a href="#rahisaathi">RahiSaathi</a></th><td>A voice co-pilot for delivery riders</td><td class="index__links"><a href="https://github.com/shen947/rahisaathi">Code</a></td></tr>
-        <tr><th scope="row">CommerceGuard Lab</th><td>Checks a checkout against the order</td><td class="index__links"><a href="https://commerceguard-lab.pages.dev/">Try it</a></td></tr>
-        <tr><th scope="row">Context Lineage Lab</th><td>Lineage with reviewed metadata</td><td class="index__links"><a href="https://context-lineage-lab.pages.dev/">Try it</a></td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
+  <h2 class="hidden" id="work-title">Projects</h2>
 
-<section class="stack" id="freedive" aria-labelledby="fd-title">
-  <div class="container stack__grid">
-    <div class="stack__pane">
-      <h2 id="fd-title">Freedive</h2>
-      <p class="lead">Hold three keys, say it, and Windows does it. Risky steps wait for a typed yes.</p>
-      <dl class="facts">
-        <div><dt>commands, offline</dt><dd class="num">200+</dd></div>
-        <div><dt>actions an AI may plan</dt><dd class="num">28</dd></div>
-      </dl>
-      <div class="actions">
-        <a class="btn btn--quiet" href="https://shen947.github.io/Freedive/">Try a command</a>
-        <a class="btn btn--quiet" href="https://github.com/shen947/Freedive">Code</a>
+  <article class="panel panel--blue" id="freedive" aria-labelledby="fd">
+    <div class="panel__say">
+      <p class="say" lang="hi-Latn">“Computer band karo.”</p>
+      <p class="gloss">Hindi for “shut the computer down”.</p>
+    </div>
+    <div class="panel__do">
+      <h3 id="fd">Freedive</h3>
+      <p>Runs Windows by voice, in English and Hinglish. More than 200 commands work offline, with no account and no AI key. Anything risky, like this one, waits for a typed yes.</p>
+      <div class="row">
+        <a class="btn btn--solid" href="https://shen947.github.io/Freedive/">Try a command</a>
+        <a class="btn" href="https://github.com/shen947/Freedive">Code</a>
       </div>
     </div>
-    <div class="stack__shots">
-      <figure class="shot"><div class="shot__frame" data-slot="freedive-bar" data-kind="product"><img src="img/freedive-bar.webp" srcset="img/freedive-bar-800.webp 800w, img/freedive-bar.webp 1000w" sizes="(min-width: 60rem) 52vw, 100vw" width="1000" height="653" alt="The Freedive bar listening, then reporting it opened Notepad, then an amber card asking for a typed yes before shutting down" loading="lazy"></div><figcaption class="caption">The bar, captured on Windows by CI.</figcaption></figure>
-      <figure class="shot"><div class="shot__frame" data-slot="freedive-compare" data-kind="product"><img src="img/freedive-compare.webp" srcset="img/freedive-compare-800.webp 800w, img/freedive-compare.webp 1600w" sizes="(min-width: 60rem) 52vw, 100vw" width="1600" height="1040" alt="Table comparing Freedive with two other voice agents on keys, privacy, Windows, Hinglish and price" loading="lazy"></div><figcaption class="caption">How it compares, as of December 2026.</figcaption></figure>
-    </div>
-  </div>
-</section>
+    <figure class="panel__show panel__show--dark">
+      <img src="img/freedive-bar.webp" srcset="img/freedive-bar-800.webp 800w, img/freedive-bar.webp 1000w" sizes="(min-width: 60rem) 50vw, 100vw" width="1000" height="653" loading="lazy" alt="The Freedive bar listening, reporting that it opened Notepad, then asking for a typed yes before shutting down">
+    </figure>
+  </article>
 
-<section class="stack stack--well" id="bolo-khata" aria-labelledby="bk-title">
-  <div class="container stack__grid">
-    <div class="stack__pane">
-      <h2 id="bk-title">Bolo Khata</h2>
-      <p class="lead">My father’s shop runs on udhaar. One spoken sentence now makes the entry.</p>
-      <dl class="facts">
-        <div><dt>backend tests</dt><dd class="num">358</dd></div>
-        <div><dt>fuzzed sentences, no crash</dt><dd class="num">4,000</dd></div>
-      </dl>
-      <div class="actions">
-        <a class="btn btn--quiet" href="https://bolo-khata-lucv.onrender.com/">Live demo</a>
-        <a class="btn btn--quiet" href="https://drive.google.com/file/d/1WZqULQn2dxvKkSxSnJ2WQqoT_6iksasq/view">1-minute video</a>
-        <a class="btn btn--quiet" href="https://github.com/shen947/bolo-khata">Code</a>
+  <article class="panel panel--gold" id="bolo-khata" aria-labelledby="bk">
+    <div class="panel__say">
+      <p class="say" lang="hi-Latn">“Ramesh ne 250 ka saman liya, kal dega.”</p>
+      <p class="gloss">Ramesh took goods worth ₹250. He’ll pay tomorrow.</p>
+    </div>
+    <div class="panel__do">
+      <h3 id="bk">Bolo Khata</h3>
+      <p>A credit ledger for Indian corner shops that you talk to. It reads the entry back, saves it, sends the WhatsApp reminder and takes payment by UPI. Finalist at India Runs on Voice, 2026.</p>
+      <div class="row">
+        <a class="btn btn--solid" href="https://bolo-khata-lucv.onrender.com/">Live demo</a>
+        <a class="btn" href="https://drive.google.com/file/d/1WZqULQn2dxvKkSxSnJ2WQqoT_6iksasq/view">1-minute video</a>
+        <a class="btn" href="https://github.com/shen947/bolo-khata">Code</a>
       </div>
     </div>
-    <div class="stack__shots">
-      <figure class="shot"><div class="shot__frame" data-slot="bolo-laptop" data-kind="product"><img src="img/bolo-laptop.webp" srcset="img/bolo-laptop-800.webp 800w, img/bolo-laptop.webp 1366w" sizes="(min-width: 60rem) 52vw, 100vw" width="1366" height="860" alt="Bolo Khata home screen in Hindi: total owed, a large microphone button and the customers to collect from today, each with a WhatsApp button" loading="lazy"></div><figcaption class="caption">Home, in Hindi: who owes what.</figcaption></figure>
-      <figure class="shot shot--phones">
-        <div class="phones">
-          <div class="shot__frame shot__frame--phone" data-slot="bolo-home" data-kind="product"><img src="img/bolo-home.webp" width="390" height="844" alt="Bolo Khata on a phone, the speak button" loading="lazy"></div>
-          <div class="shot__frame shot__frame--phone" data-slot="bolo-confirm" data-kind="product"><img src="img/bolo-confirm.webp" width="390" height="844" alt="Bolo Khata reading an entry back for confirmation" loading="lazy"></div>
-          <div class="shot__frame shot__frame--phone" data-slot="bolo-statement" data-kind="product"><img src="img/bolo-statement.webp" width="390" height="844" alt="A customer's statement page with a UPI payment code" loading="lazy"></div>
-        </div>
-        <figcaption class="caption">Speak, confirm, and the customer’s statement.</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
+    <figure class="panel__show phones">
+      <img src="img/bolo-home.webp" width="390" height="844" loading="lazy" alt="Bolo Khata on a phone, with one large microphone button">
+      <img src="img/bolo-confirm.webp" width="390" height="844" loading="lazy" alt="Bolo Khata reading a ₹250 entry back for Ramesh Patil">
+      <img src="img/bolo-statement.webp" width="390" height="844" loading="lazy" alt="The customer's statement with a UPI payment code">
+    </figure>
+  </article>
 
-<section class="stack" id="dash2pipe" aria-labelledby="dp-title">
-  <div class="container stack__grid">
-    <div class="stack__pane">
-      <h2 id="dp-title">dash2pipe</h2>
-      <p class="lead">A dashboard screenshot in. A data model, SQL per metric and a DuckDB pipeline out.</p>
-      <p class="note">Every query is checked against the numbers on screen.</p>
-      <div class="actions">
-        <a class="btn btn--quiet" href="https://shen947.github.io/dash2pipe/">See the samples</a>
-        <a class="btn btn--quiet" href="https://github.com/shen947/dash2pipe">Code</a>
+  <article class="panel panel--white" id="dash2pipe" aria-labelledby="dp">
+    <div class="panel__say">
+      <p class="say">One screenshot. No database.</p>
+      <p class="gloss">Just a picture of someone’s dashboard.</p>
+    </div>
+    <div class="panel__do">
+      <h3 id="dp">dash2pipe</h3>
+      <p>Works backwards from the picture to a data model, SQL for every number and a pipeline that runs. Then it checks each query against the screenshot, and says which ones don’t match.</p>
+      <div class="row">
+        <a class="btn btn--solid" href="https://shen947.github.io/dash2pipe/">See the samples</a>
+        <a class="btn" href="https://github.com/shen947/dash2pipe">Code</a>
       </div>
     </div>
-    <div class="stack__shots">
-      <figure class="shot"><div class="shot__frame" data-slot="dash2pipe-sample" data-kind="product"><img src="img/dash2pipe-sample.webp" srcset="img/dash2pipe-sample-800.webp 800w, img/dash2pipe-sample.webp 1600w" sizes="(min-width: 60rem) 52vw, 100vw" width="1600" height="1000" alt="dash2pipe sample report: the dashboard image beside each metric's check, two matches and one mismatch" loading="lazy"></div><figcaption class="caption">A planted wrong query, caught. Three samples run with no API key.</figcaption></figure>
-    </div>
-  </div>
-</section>
+    <figure class="panel__show pair">
+      <img src="img/dash2pipe-sample.webp" srcset="img/dash2pipe-sample-800.webp 800w, img/dash2pipe-sample.webp 1600w" sizes="(min-width: 60rem) 50vw, 100vw" width="1600" height="1000" loading="lazy" alt="The dash2pipe report: each number on the dashboard marked as a match or a mismatch">
+      <img src="img/dash2pipe-input.webp" width="1200" height="737" loading="lazy" alt="The sample dashboard screenshot that went in">
+    </figure>
+  </article>
 
-<section class="stack" id="rahisaathi" aria-labelledby="rs-title">
-  <div class="container stack__grid">
-    <div class="stack__pane">
-      <h2 id="rs-title">RahiSaathi</h2>
-      <p class="lead">A rider says what went wrong, helmet on. The agent acts on a spoken “haan”.</p>
-      <dl class="facts">
-        <div><dt>metres away: “not home” is refused</dt><dd class="num">250</dd></div>
-        <div><dt>rupees: a bigger refund needs a supervisor</dt><dd class="num">500</dd></div>
-      </dl>
-      <div class="actions">
-        <a class="btn btn--quiet" href="https://drive.google.com/drive/folders/1qBJdC6T3DNEQQiWs8yOO_ABfl_wDyxYv">Video and slides</a>
-        <a class="btn btn--quiet" href="https://github.com/shen947/rahisaathi">Code</a>
+  <article class="panel panel--plum" id="rahisaathi" aria-labelledby="rs">
+    <div class="panel__say">
+      <p class="say" lang="hi-Latn">“4417 ka customer ghar pe nahi… nahi wait, 4471.”</p>
+      <p class="gloss">Customer 4417 isn’t home… no wait, 4471.</p>
+    </div>
+    <div class="panel__do">
+      <h3 id="rs">RahiSaathi</h3>
+      <p>A delivery rider talks, helmet on, phone in pocket. It catches the right order, messages the customer, books a new slot and asks for a spoken “haan” before it acts. A team project, on synthetic data.</p>
+      <div class="row">
+        <a class="btn btn--solid" href="https://drive.google.com/drive/folders/1qBJdC6T3DNEQQiWs8yOO_ABfl_wDyxYv">Video and slides</a>
+        <a class="btn" href="https://github.com/shen947/rahisaathi">Code</a>
       </div>
     </div>
-    <div class="stack__shots">
-      <figure class="shot"><div class="shot__frame" data-slot="rahisaathi-readback" data-kind="product"><img src="img/rahisaathi-readback.webp" srcset="img/rahisaathi-readback-800.webp 800w, img/rahisaathi-readback.webp 1600w" sizes="(min-width: 60rem) 52vw, 100vw" width="1600" height="1000" alt="RahiSaathi demo: the rider's phone asks haan or nahi after the customer replied with a new delivery slot" loading="lazy"></div><figcaption class="caption">Customer not home: rebooked, then read back. A team project, on synthetic data.</figcaption></figure>
-    </div>
-  </div>
+    <figure class="panel__show">
+      <img src="img/rahisaathi-readback.webp" srcset="img/rahisaathi-readback-800.webp 800w, img/rahisaathi-readback.webp 1600w" sizes="(min-width: 60rem) 50vw, 100vw" width="1600" height="1000" loading="lazy" alt="RahiSaathi's demo: the rider's phone asks haan or nahi after the customer picks a new slot">
+    </figure>
+  </article>
 </section>
 
-<section class="practice" id="practice" aria-labelledby="practice-title">
-  <div class="container practice__grid">
-    <div class="practice__head">
-      <h2 id="practice-title">At General Mills since 2023</h2>
-      <p class="lead">Data Engineer I in Mumbai. The code stays private.</p>
+<section class="story" id="story" aria-labelledby="story-title">
+  <h2 id="story-title">My father runs his shop from a notebook. I build what comes next.</h2>
+  <div class="story__cols">
+    <div class="prose">
+      <p>His store sees about 100 customers a day, most of them on credit or advance. When it’s busy, an entry gets written late, half-written, or not at all.</p>
+      <p>I’ve been a data engineer at General Mills since 2023, and the problem is the same with bigger notebooks: records in the wrong place, in the wrong shape, that someone needs to trust by morning.</p>
     </div>
-    <ul class="rows">
-      <li><h3>AI tools people use</h3><p>Two, taken from prototype to production.</p><dl class="facts facts--row"><div><dt>teams on the metadata platform</dt><dd class="num">20+</dd></div><div><dt>people using the data assistant</dt><dd class="num">200+</dd></div></dl></li>
-      <li><h3>Pipelines and models</h3><p>Old SQL jobs rewritten for Airflow and BigQuery.</p><dl class="facts facts--row"><div><dt>legacy jobs rewritten</dt><dd class="num">50+</dd></div><div><dt>dbt models owned</dt><dd class="num">160+</dd></div></dl></li>
-      <li><h3>Cost</h3><p>Query and workload tuning.</p><dl class="facts facts--row"><div><dt>cut from the team’s GCP costs</dt><dd class="num">15%</dd></div></dl></li>
-    </ul>
+    <dl class="nums">
+      <div><dt>teams use the AI metadata platform I took to production</dt><dd>20+</dd></div>
+      <div><dt>people ask questions of the data assistant I built</dt><dd>200+</dd></div>
+      <div><dt>dbt models I own</dt><dd>160+</dd></div>
+      <div><dt>old SQL jobs rewritten for Airflow and BigQuery</dt><dd>50+</dd></div>
+    </dl>
   </div>
-</section>
-
-<section class="record" id="record" aria-labelledby="record-title">
-  <div class="container">
-    <div class="sheet record__sheet">
-      <h2 id="record-title" class="record__title">Record</h2>
-      <table class="ledger ledger--record">
-        <thead><tr><th scope="col" class="num">Year</th><th scope="col">Role, study or result</th><th scope="col">Where</th></tr></thead>
-        <tbody>
-          <tr class="ledger__group"><th scope="rowgroup" colspan="3">Work</th></tr>
-          <tr class="is-current"><td class="num">2026</td><td>Data Engineer I</td><td>General Mills, Mumbai</td></tr>
-          <tr><td class="num">2024</td><td>Associate Data Engineer</td><td>General Mills</td></tr>
-          <tr><td class="num">2023</td><td>Data Engineer Trainee</td><td>General Mills</td></tr>
-          <tr><td class="num">2023</td><td>Data Engineer Intern</td><td>General Mills</td></tr>
-        </tbody>
-        <tbody>
-          <tr class="ledger__group"><th scope="rowgroup" colspan="3">Study</th></tr>
-          <tr><td class="num">2023</td><td>MCA</td><td>VESIT, University of Mumbai</td></tr>
-          <tr><td class="num">2021</td><td>B.Sc. Computer Science</td><td>Thakur Ramnarayan College, University of Mumbai</td></tr>
-        </tbody>
-        <tbody>
-          <tr class="ledger__group"><th scope="rowgroup" colspan="3">Recognition</th></tr>
-          <tr><td class="num">2026</td><td>Finalist, India Runs on Voice</td><td>Scaler × Wispr Flow, Bengaluru</td></tr>
-          <tr><td class="num">2022</td><td>90th worldwide, 38th in APAC, Meta Global Hackathon</td><td>Online</td></tr>
-          <tr><td class="num">2022</td><td>Winner, Codeicon 4.0</td><td>General Mills India × K J Somaiya</td></tr>
-          <tr><td class="num">2022</td><td>Finalist, KakushIn 6.0, top 10 of 160+ teams</td><td>Nomura</td></tr>
-        </tbody>
-        <tbody>
-          <tr class="ledger__group"><th scope="rowgroup" colspan="3">Certificates</th></tr>
-          <tr><td class="num">2026</td><td>Claude Code in Action</td><td>Anthropic</td></tr>
-          <tr><td class="num">2023</td><td>dbt Fundamentals</td><td>dbt Labs</td></tr>
-          <tr><td class="num">2022</td><td>Google Data Analytics Professional Certificate</td><td>Coursera</td></tr>
-        </tbody>
-      </table>
+  <div class="story__cols story__cols--lists">
+    <div>
+      <h3>Won or placed</h3>
+      <ul class="list">
+        <li><span>India Runs on Voice, Scaler × Wispr Flow, finalist</span> <time>2026</time></li>
+        <li><span>Codeicon 4.0, General Mills India × K J Somaiya, winner</span> <time>2022</time></li>
+        <li><span>Meta Global Hackathon, 90th worldwide</span> <time>2022</time></li>
+        <li><span>Nomura KakushIn 6.0, top 10 of 160+ teams</span> <time>2022</time></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Studied</h3>
+      <ul class="list">
+        <li><span>Claude Code in Action, Anthropic</span> <time>2026</time></li>
+        <li><span>MCA, VESIT, University of Mumbai</span> <time>2023</time></li>
+        <li><span>dbt Fundamentals, dbt Labs</span> <time>2023</time></li>
+        <li><span>B.Sc. Computer Science, University of Mumbai</span> <time>2021</time></li>
+      </ul>
     </div>
   </div>
+  <p class="more">Also built: <a href="https://commerceguard-lab.pages.dev/">CommerceGuard Lab</a>, which checks a simulated checkout against the order, and <a href="https://context-lineage-lab.pages.dev/">Context Lineage Lab</a>, a walk through where a column’s numbers come from.</p>
 </section>
 
 </main>
 
-<footer class="close" aria-labelledby="close-title">
-  <div class="container close__inner">
-    <h2 id="close-title" class="close__line">A pipeline to fix, or a voice tool to build? Write to me.</h2>
-    <p class="close__mail"><a href="mailto:shubham.singh.dataeng@gmail.com">shubham.singh.dataeng@gmail.com</a></p>
-    <ul class="close__links">
-      <li><a href="https://www.linkedin.com/in/shubham-singh7882/">LinkedIn</a></li>
-      <li><a href="https://github.com/shen947">GitHub</a></li>
-    </ul>
-    <p class="close__sign">Shubham Singh, Mumbai, December 2026</p>
-  </div>
+<footer class="end" id="contact" aria-labelledby="end-title">
+  <h2 id="end-title">Got a mess? Send it over.</h2>
+  <ul>
+    <li><a href="mailto:shubham.singh.dataeng@gmail.com">shubham.singh.dataeng@gmail.com</a></li>
+    <li><a href="https://www.linkedin.com/in/shubham-singh7882/">LinkedIn</a></li>
+    <li><a href="https://github.com/shen947">GitHub</a></li>
+  </ul>
 </footer>
+<script src="mess.js?v=20261223" defer></script>
 </body>
 </html>

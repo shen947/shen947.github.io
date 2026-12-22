@@ -1,6 +1,6 @@
 # shen947.github.io
 
-Shubham Singh's personal site, served by GitHub Pages from `main` at https://shen947.github.io. Plain HTML and CSS, no build step, no JavaScript.
+Shubham Singh's personal site, served by GitHub Pages from `main` at https://shen947.github.io. Plain HTML, CSS and one small script. No build step.
 
 ## Standing rule
 
@@ -20,29 +20,31 @@ Show Shubham a short list of what will change before pushing or saving public ch
 - Projects Shubham has not made public himself.
 - Invented numbers, testimonials or logos. Every figure must come from the project's README, tests or Shubham himself.
 
+## The idea
+
+"Give me the mess. I'll build the system." The page pitches Shubham, not one project. Every project opens with its messy input (what someone said, or a screenshot) and answers with what he built. The first version of the site is tagged `site-v1`.
+
 ## Files
 
-- `index.html`: the one page. Sections in order: hero (`#top`), project index (`#work`), one `section.stack` per featured project, `#practice` (at work), `#record` (table), footer letter close.
-- `style.css`: all styles. Its first lines are the Hallmark design stamp, critique and waiver comments: keep them at the top. After any CSS change, bump the `?v=` query on the stylesheet link in `index.html` and `404.html` so cached visitors get the new file.
-- `img/`: WebP images. Each picture `name.webp` (up to 1600px wide) also has `name-800.webp`; the `<img>` carries `srcset` with both, plus `width`, `height`, `alt` and `loading="lazy"`.
-- `fonts/`: self-hosted Hanken Grotesk, Newsreader and IBM Plex Mono (latin; latin-ext only for the ₹ sign).
-- `sitemap.xml`: update `lastmod` when the page changes.
-- `404.html`, `robots.txt`, `favicon.svg`, `img/og.png` (1200x630 social preview).
+- `index.html`: hero, four `.panel` projects, `.story` (about, work figures, awards, study), `.end` (contact).
+- `style.css`: all styles, tokens at the top. After any CSS or JS change, bump the `?v=` queries in `index.html` and `404.html`.
+- `mess.js`: the hero. WebGL points move from messy lines of text to a portrait. `GRID` is a 108 x 108 brightness map of his photo, `LINES` holds the messy phrases. The still `img/portrait.webp` shows when motion is reduced, scripts are off, or there is no graphics chip. `?force` runs the animation anyway and `?sorted` jumps to the finished portrait.
+- `fonts/`: Anek Latin (Ek Type, SIL Open Font License), variable width and weight, plus the rupee sign.
+- `img/og.png`: 1200 x 630 share image. Bump its `?v=` when it changes.
 
 ## Adding or updating a project
 
-1. **Index row** in `#work`: `<th scope="row">` with the name (linked to its section if it has one), a description of eight words or fewer, and one link (`Try it` if there is a live demo, otherwise `Code`). The table should hold six to eight rows; drop the weakest when it grows past that.
-2. **Stack section** (only for the four or so strongest projects): copy an existing `section.stack`. Left pane: `h2` with the name, one `.lead` sentence, a `dl.facts` with one or two real figures (figure in `dd`, label in `dt`), and quiet buttons. Right side: one or two real screenshots in `.shot__frame` with `data-kind="product"` and a one-line factual caption. Neighbouring stack sections alternate: at most one more `stack--well` band.
-3. **Screenshots**: capture the real running product (never a mock), 1440 x 900 at 2x, convert to WebP at 1600 and 800 wide. Check for personal data before using one.
-4. **Record table**: add hackathon results and role changes under the right `tbody` group, newest first, year in the `.num` cell.
+1. Copy a `.panel`. `.say` is the real messy input, quoted from the project; `.gloss` explains it in plain English; then the name, two or three plain sentences and links.
+2. Keep four panels, or five at most. Smaller work goes in the "Also built" line.
+3. Neighbouring panels must differ in colour. On a desktop each panel must fit one screen, because the next one slides over it: check at 1280 x 720.
+4. Screenshots show the real running product, as WebP, with no personal data.
+5. New awards and certificates go at the top of their list in `.story`.
 
-## Design rules (Almanac theme)
+## Design rules
 
-- Colours and fonts only through the tokens at the top of `style.css`. Magenta (`--color-accent`) stays under about 5% of any screen: the one filled button (in the hero), link underlines, the current row.
-- Square corners, two rule weights, no shadows, no gradients, no emoji icons. Figures in IBM Plex Mono: right-aligned in tables, starting at the text edge in `dl.facts`.
-- Labels and captions in sentence case, never uppercase or letter-spaced. No middle-dot strings, no arrows glued to links.
-- Copy: plain and specific. No em dashes, no hype words (seamless, robust, effortless, next-generation…).
-- Keep total visible words near 450 and about 80 per screen; add pictures or figures rather than paragraphs.
+- Colours: account-book red, ink blue, marigold, plum, white. One solid colour per section. No gradients.
+- One typeface. Narrow type is what people say; wide type is what gets built.
+- The hero is the only animation. Sentence case everywhere. No em dashes, no hype words.
 
 ## Before pushing
 
