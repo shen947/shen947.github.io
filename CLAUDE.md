@@ -22,7 +22,7 @@ Show Shubham a short list of what will change before pushing or saving public ch
 
 ## The idea
 
-"Give me the mess. I'll build the system." The page pitches Shubham, not one project. Every project opens with its messy input (what someone said, or a screenshot) and answers with what he built. The first version of the site is tagged `site-v1`.
+"Give me the mess. I'll build the system." The page pitches Shubham, not one project. Every project opens with its messy input (what someone said, or a screenshot) and answers with what he built. The first version of the site is on the branch `site-v1`.
 
 ## Files
 

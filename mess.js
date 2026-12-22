@@ -121,6 +121,9 @@ const GRID='00000000000000000000000000000000000000000000000000000000000000000000
   const still = () => { seen = false; root.classList.remove('live'); };
 
   function begin() {
+    // No graphics chip (the browser is faking one in software): show the still portrait.
+    const info = gl.getExtension('WEBGL_debug_renderer_info');
+    if (!force && /swiftshader|llvmpipe|software|basic render/i.test(gl.getParameter(info ? info.UNMASKED_RENDERER_WEBGL : gl.RENDERER))) return still();
     if (!setup()) return still();
     layout(); window.messReady = true;
     if (demo) { p = goal = 1; label(); draw(0); return; }
