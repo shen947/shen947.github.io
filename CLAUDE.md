@@ -22,29 +22,37 @@ Show Shubham a short list of what will change before pushing or saving public ch
 
 ## The idea
 
-"Give me the mess. I'll build the system." The page pitches Shubham, not one project. Every project opens with its messy input (what someone said, or a screenshot) and answers with what he built. The first version of the site is on the branch `site-v1`.
+"Give me the mess. I'll build the system." The page pitches Shubham, not one project, so the headline, intro and role texts stay true when projects change. Do not rewrite them for a new project. The first version of the site is on the branch `site-v1`.
 
 ## Files
 
-- `index.html`: hero, four `.panel` projects, `.story` (about, work figures, awards, study), `.end` (contact).
+- `index.html`: hero, `#do` (three roles), `#work` (four cards and the "More" list), `#record` (awards, study), `.end` (contact).
 - `style.css`: all styles, tokens at the top. After any CSS or JS change, bump the `?v=` queries in `index.html` and `404.html`.
-- `mess.js`: the hero. WebGL points move from messy lines of text to a portrait. `GRID` is a 108 x 108 brightness map of his photo, `LINES` holds the messy phrases. The still `img/portrait.webp` shows when motion is reduced, scripts are off, or there is no graphics chip. `?force` runs the animation anyway and `?sorted` jumps to the finished portrait.
+- `mess.js`, WebGL, no libraries:
+  - Hero: letters sort from messy lines into a portrait. `GRID` is a 108 x 108 brightness map of his photo, `LINES` the messy phrases. Visitors can type their own words. The text is never sent, stored or put in the address, and must stay that way.
+  - `#do`: the letters take one shape per role as the page scrolls. Shapes are drawn in `SHAPES`.
+  - Still pictures (`img/portrait.webp`, `img/shape-1..3.webp`) show when motion is reduced, scripts are off, or there is no graphics chip.
+  - `?force` runs it anyway, `?sorted` jumps to the finished portrait, `?sorted&shape=1` holds a role shape.
 - `fonts/`: Anek Latin (Ek Type, SIL Open Font License), variable width and weight, plus the rupee sign.
 - `img/og.png`: 1200 x 630 share image. Bump its `?v=` when it changes.
 
 ## Adding or updating a project
 
-1. Copy a `.panel`. `.say` is the real messy input, quoted from the project; `.gloss` explains it in plain English; then the name, two or three plain sentences and links.
-2. Keep four panels, or five at most. Smaller work goes in the "Also built" line.
-3. Neighbouring panels must differ in colour. On a desktop each panel must fit one screen, because the next one slides over it: check at 1280 x 720.
+New public repos join the "More" list by themselves, newest first, using the repo's name, description and website link. So a new project needs a good one-sentence description and a website link on GitHub. Nothing else is required. Add the topic `not-on-site` to keep a repo off.
+
+To promote a project to one of the four cards:
+
+1. Swap it with the weakest card and move that one to the "More" list. Keep an even number of cards.
+2. Copy a `.card`: name, one line on what goes in and what comes out (`.card__say`), two plain sentences, links, and a screenshot.
+3. Add its repo name to `skip` in `mess.js` so it is not listed twice.
 4. Screenshots show the real running product, as WebP, with no personal data.
-5. New awards and certificates go at the top of their list in `.story`.
+5. New awards and certificates go at the top of their list in `#record`.
 
 ## Design rules
 
-- Colours: account-book red, ink blue, marigold, plum, white. One solid colour per section. No gradients.
+- Colours: red, ink blue, marigold, plum, white. One solid colour per block. No gradients.
 - One typeface. Narrow type is what people say; wide type is what gets built.
-- The hero is the only animation. Sentence case everywhere. No em dashes, no hype words.
+- The letters are the only animation. Sentence case everywhere. No em dashes, no hype words.
 
 ## Before pushing
 
